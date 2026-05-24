@@ -4,7 +4,10 @@ import Lightbox from "yet-another-react-lightbox";
 import "yet-another-react-lightbox/styles.css";
 import Inline from "yet-another-react-lightbox/plugins/inline";
 import { slides } from "../slides";
-
+import Button from "@mui/material/Button";
+import PictureAsPdfIcon from "@mui/icons-material/PictureAsPdf";
+import { Android } from "@mui/icons-material";
+import { Apple } from "@mui/icons-material";
 export default function HablApp() {
   const [open, setOpen] = React.useState(false);
   const [index, setIndex] = React.useState(0);
@@ -44,6 +47,29 @@ export default function HablApp() {
   return (
     <div id="hablapp" className="w-full px-[12%] py-10 scroll-mt-20">
       <h2 className="text-center text-5xl font-Ovo">HablApp</h2>
+<div className="flex flex-col sm:flex-row items-center justify-center gap-6 my-10">
+  <Button
+    className="w-56"
+    variant="contained"
+    color="primary"
+    startIcon={<Android />}
+    href="https://play.google.com/store/apps/details?id=com.CarHaVoz.HablApp&utm_source=emea_Med"
+    target="_blank"
+  >
+    PLAY STORE
+  </Button>
+
+  <Button
+    className="w-56"
+    variant="contained"
+    color="secondary"
+    startIcon={<Apple />}
+    href=""
+    target="_blank"
+  >
+    Apple Store
+  </Button>
+</div>
       <p className="text-center max-w-2xl mx-auto mt-5 font-Ovo text-justify">
         HablApp es una aplicación desarrollada para el proyecto CarHaVoz. Su
         objetivo es facilitar la obtención de muestras de voz a distancia,
