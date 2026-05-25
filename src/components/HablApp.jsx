@@ -67,7 +67,7 @@ export default function HablApp() {
     href=""
     target="_blank"
   >
-    Apple Store
+    Apple Store (proximamente)
   </Button>
 </div>
       <p className="text-center max-w-2xl mx-auto mt-5 font-Ovo text-justify">
