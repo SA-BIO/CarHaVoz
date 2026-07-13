@@ -222,6 +222,16 @@ npm run lint
 
 Mantén los recursos públicos en `public/assets`, los componentes en `src/components` y actualiza este README si cambian los comandos, integraciones o requisitos del proyecto.
 
-## Licencia
+## Licencia, ciencia abierta y evaluación responsable
 
-Este repositorio no incluye actualmente un archivo de licencia. Salvo indicación expresa de sus responsables, no debe asumirse permiso para reutilizar el código, los textos, las imágenes, los documentos ni los datos del proyecto.
+En consonancia con los principios de [CoARA](https://coara.eu/agreement/the-agreement-full-text/) y la [Declaración de San Francisco sobre la Evaluación de la Investigación (DORA)](https://sfdora.org/read/), el proyecto promueve la difusión abierta y la evaluación responsable de sus resultados. Se reconoce la diversidad de contribuciones y productos de investigación —publicaciones, software, metodologías, conjuntos de datos y actividades de impacto social— y se prioriza su calidad, contenido, reproducibilidad y contribución científica y social, evitando utilizar métricas de revista como sustituto de la valoración del trabajo.
+
+Siempre que las obligaciones éticas, legales, contractuales y de protección de datos lo permitan, los resultados del proyecto se harán accesibles y reutilizables mediante repositorios adecuados, de acuerdo con los principios de ciencia abierta y FAIR.
+
+Salvo que se indique expresamente otra licencia o titularidad, los materiales publicados en este repositorio se distribuyen bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es). Esta licencia permite compartir y adaptar los materiales siempre que:
+
+- se reconozca adecuadamente la autoría y se indique si se han realizado cambios;
+- no se utilicen con fines comerciales; y
+- cualquier material derivado se distribuya bajo la misma licencia.
+
+La licencia no se aplica a materiales de terceros identificados como tales ni concede derechos sobre marcas, logotipos o elementos sujetos a otros permisos. Los datos personales, clínicos, biométricos y las grabaciones de voz tampoco forman parte del material abierto y estarán sujetos en todo momento al consentimiento informado, los protocolos éticos aplicables y la normativa de protección de datos.
