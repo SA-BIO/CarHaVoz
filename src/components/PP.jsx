@@ -43,6 +43,14 @@ export default function PrivacyPolicy() {
           </a>
         </strong>
       </p>
+      <p className="text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo text-justify">
+        Si desea excluir su participación en el proyecto y eliminar su código de acceso, por favor 
+        indiquenoslo junto con su código de acceso en el apartado inferior, "
+        <strong>
+          Contáctanos
+        </strong>
+        ".
+      </p>
       <div className="grid grid-cols-auto gap-6 my-10">
         <Button
           variant="contained"

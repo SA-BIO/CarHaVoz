@@ -30,10 +30,10 @@ export default function HablApp() {
       link: "#",
     },
     {
-      name: "Adroid e IOS",
+      name: "Android e IOS",
       icon: "./assets/mobile-icon.png",
       description:
-        "La aplicación se encuentra disponible para dispositvos IOS y Android.",
+        "La aplicación se encuentra disponible para dispositivos IOS y Android.",
       link: "#",
     },
     {
