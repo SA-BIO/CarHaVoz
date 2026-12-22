@@ -45,11 +45,15 @@ export default function PrivacyPolicy() {
       </p>
       <p className="text-center max-w-2xl mx-auto mt-5 mb-12 font-Ovo text-justify">
         Si desea excluir su participación en el proyecto y eliminar su código de acceso, por favor 
-        indiquenoslo junto con su código de acceso en el apartado inferior, "
+        indiquenoslo junto con su código de acceso enviando un correo a{" "}
         <strong>
-          Contáctanos
+          <a
+            href="mailto:rafael.martinezo@upm.es"
+            className="text-blue-600 underline hover:text-blue-800"
+          >
+            rafael.martinezo@upm.es
+          </a>
         </strong>
-        ".
       </p>
       <div className="grid grid-cols-auto gap-6 my-10">
         <Button
